@@ -1,0 +1,10 @@
+# 1. Crear proyecto
+npx create-next-app@latest coremind-ai
+cd coremind-ai
+
+# 2. Instalar Tailwind
+npm install -D tailwindcss postcss autoprefixer
+npx tailwindcss init -p
+
+# 3. Instalar dependencias extra (opcional)
+npm install openai
